@@ -1,0 +1,29 @@
+# Game server (not your code, and large)
+*.jar
+greed_island/
+server.log
+
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# Colab / OS
+.config/
+sample_data/
+drive/
+.DS_Store
+
+# Secrets (never commit a GitHub token)
+.env
+*token*
+
+# Training artifacts: keep only the final exported agent
+rezultati/*.pt
+*.npz
+*.log
+
+# Submission zip
+*.zip
